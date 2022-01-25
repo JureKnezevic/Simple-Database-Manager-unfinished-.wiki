@@ -65,7 +65,7 @@ Drugi način za uređivanje podataka je putem tekstualnog prozora na donjem dije
 
 ***
 
-[NEDOVRŠENO]
+[NEDOVRŠENO, ne radi kako spada]
 
 Ukoliko korisnik klikne na gumb "Edit table" dok se nalazi u table view prozoru, korisnik može jednostavno mijenjati vrijednosti u bilo kojem stupcu ili retku, te spremiti tablicu
 
